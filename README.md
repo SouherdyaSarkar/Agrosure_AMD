@@ -1,8 +1,8 @@
 
 
 # 🚜 AgroSure.ai – AI-Powered Insurance & Loans for Bharat’s Farmers  
-*Team: BongoBoltu (Team 71)*  
-**Members:** Uddalak Mukhopadhyay, Nirupon Pal, Sayantan Patra, Souherdya Sarkar  
+*Team: BongoBoltu*  
+**Members:** Uddalak Mukhopadhyay, Nirupon Pal, Souherdya Sarkar  
 
 ---
 
